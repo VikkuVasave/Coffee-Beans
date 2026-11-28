@@ -309,8 +309,14 @@
   .bg-\[url\(\'\.\/img\/bg-image\.jpeg\'\)\] {
     background-image: url('./img/bg-image.jpeg');
   }
+  .bg-\[url\(\'\/Coffee-Beans\/img\/bg-image\.jpeg\'\)\] {
+    background-image: url('/Coffee-Beans/img/bg-image.jpeg');
+  }
   .bg-\[url\(\'\/img\/bg-image\.jpeg\'\)\] {
     background-image: url('/img/bg-image.jpeg');
+  }
+  .bg-\[url\(\/Coffee-Beans\/img\/bg-image\.jpeg\)\] {
+    background-image: url(/Coffee-Beans/img/bg-image.jpeg);
   }
   .bg-cover {
     background-size: cover;
